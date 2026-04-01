@@ -36,3 +36,4 @@ else:  # 其他系统
 name = input("请输入本人姓名: ")
 rank = df[df["考生姓名"] == name].index[0]
 print(f"本人结果排名: {rank}")
+df.iloc[:, 9:].describe()
